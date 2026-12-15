@@ -62,7 +62,8 @@ Here are my main works. The list will be updated!
 | 💀 **[Horror Mod (Minecraft) - alpha_deprecated](https://github.com/gdacoff/Alpha_Deprecated)** | A conceptual horror mod based on leaked 2009 core mechanics. | 🟡 In development |
 | ⚙️ **[Tech mod (Minecraft) - KilllTheFrizz](https://github.com/gdacoff/KilllTheFrizz)** | A server-side performance optimization mod for Minecraft 1.21.1, focused on reducing entity-related server load through intelligent entity sleeping, villager AI throttling, and collision optimization. | 🟢 Completed (Beta Version) |
 | 🌐 **[SearchGitKiller](https://github.com/gdacoff/SearchGitKiller)** | A site for searching GitHub projects by a rough description, without the exact name. | 🟢 Completed (Beta Version) |
-| 💻 **[SearchGitKillerApp](https://github.com/gdacoff/SearchGitKillerApp)** | A desktop search app for GitHub projects based on a rough description | 🟢 Completed (Beta Version) |
+| 💻 **[SearchGitKillerApp](https://github.com/gdacoff/SearchGitKillerApp)** | A desktop search app for GitHub projects based on a rough description. | 🟢 Completed (Beta Version) |
+| 👁‍🗨 **[KillerMaxCLI](https://github.com/gdacoff/KillerMaxCLI)** | A unified tool for running, managing, and interacting with multiple independent CLIs. | ⚪ Concept |
 
 <div align="center">
   <br>
