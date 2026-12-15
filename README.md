@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="500" height="282" alt="16933d90296555d891d55f3c366b12e7" src="https://github.com/user-attachments/assets/e06dbd62-909c-4037-b344-a8b6d56cdbed" />
+  <img width="933" height="396" alt="4bea4e3cea62fe593531aeeacb69d941" src="https://github.com/user-attachments/assets/2ff92042-c3f4-41af-ba0a-e702f170c803" />
 
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=8A2BE2&center=true&vCenter=true&width=500&lines=All+hail+Lelouch!;Java+Developer+%26+Mod+Creator;Turning+ideas+into+reality" alt="Typing SVG" />
 </div>
