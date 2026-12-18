@@ -20,22 +20,9 @@
 
 ## One developer, two directions
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>KillerZero_11</h3>
-      <sub><b>Tools &amp; developer utilities</b></sub>
-      <br /><br />
-      The software and tools side. Search engines, desktop apps, CLI managers and server performance tooling like <b>KilllTheFrizz</b> built in Java, Rust, Go, JavaScript and Python.
-    </td>
-    <td width="50%" valign="top">
-      <h3>gdacoff</h3>
-      <sub><b>Mods, games &amp; Minecraft systems</b></sub>
-      <br /><br />
-      The game development side. Commissioned urban Minecraft mods, atmospheric retro horror experiments and custom gameplay mechanics.
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img width="900" alt="KillerZero_11 (Tools & developer utilities) vs gdacoff (Mods, games & Minecraft systems)" src="./assets/directions.svg" />
+</div>
 
 <div align="center">
   <br />
