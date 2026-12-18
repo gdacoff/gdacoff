@@ -59,16 +59,16 @@
 
   <br />
 
-  <img src="https://img.shields.io/badge/Minecraft_Forge-0f071a?style=for-the-badge&logo=minecraft&logoColor=ffffff&labelColor=ff1f3d" alt="Minecraft Forge" />
-  <img src="https://img.shields.io/badge/Minecraft_NeoForge-0f071a?style=for-the-badge&logo=minecraft&logoColor=ffffff&labelColor=ff1f3d" alt="Minecraft NeoForge" />
-  <img src="https://img.shields.io/badge/Minecraft_Fabric-0f071a?style=for-the-badge&logo=minecraft&logoColor=ffffff&labelColor=ff1f3d" alt="Minecraft Fabric" />
+  <img src="https://img.shields.io/badge/Minecraft_Forge-0f071a?style=for-the-badge&logo=curseforge&logoColor=ffffff&labelColor=ff1f3d" alt="Minecraft Forge" />
+  <img src="https://img.shields.io/badge/Minecraft_NeoForge-0f071a?style=for-the-badge&logo=curseforge&logoColor=ffffff&labelColor=ff1f3d" alt="Minecraft NeoForge" />
+  <img src="https://img.shields.io/badge/Minecraft_Fabric-0f071a?style=for-the-badge&logo=modrinth&logoColor=ffffff&labelColor=ff1f3d" alt="Minecraft Fabric" />
 
   <br />
 
   <img src="https://img.shields.io/badge/HTML5-0f071a?style=for-the-badge&logo=html5&logoColor=ffffff&labelColor=2e1065" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-0f071a?style=for-the-badge&logo=css3&logoColor=ffffff&labelColor=2e1065" alt="CSS3" />
+  <img src="https://img.shields.io/badge/CSS3-0f071a?style=for-the-badge&logo=css&logoColor=ffffff&labelColor=2e1065" alt="CSS3" />
   <img src="https://img.shields.io/badge/IntelliJ_IDEA-0f071a?style=for-the-badge&logo=intellijidea&logoColor=ffffff&labelColor=2e1065" alt="IntelliJ IDEA" />
-  <img src="https://img.shields.io/badge/VS_Code-0f071a?style=for-the-badge&logo=visualstudiocode&logoColor=ffffff&labelColor=2e1065" alt="VS Code" />
+  <img src="https://img.shields.io/badge/VS_Code-0f071a?style=for-the-badge&logo=vscodium&logoColor=ffffff&labelColor=2e1065" alt="VS Code" />
   <img src="https://img.shields.io/badge/Gradle-0f071a?style=for-the-badge&logo=gradle&logoColor=ffffff&labelColor=2e1065" alt="Gradle" />
   <img src="https://img.shields.io/badge/Git-0f071a?style=for-the-badge&logo=git&logoColor=ffffff&labelColor=2e1065" alt="Git" />
 </div>
