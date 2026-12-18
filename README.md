@@ -81,17 +81,17 @@
 
 ## Projects
 
-Statuses here automatically sync with **[gdacoff.github.io](https://gdacoff.github.io/)**.
+<sub>Statuses here automatically sync with <b>gdacoff.github.io</b>.</sub>
 
-| Name | Project Description | Status |
+| Project | Description | Status |
 | :--- | :--- | :--- |
-| **[Tech mod (Minecraft) - KilllTheFrizz](https://github.com/gdacoff/KilllTheFrizz)** | Server-side performance optimization mod for Minecraft 1.21.1, focused on intelligent entity sleeping, villager AI throttling, and collision optimization. | 🟢 Completed (Beta Version) |
-| **[SearchGitKiller](https://github.com/gdacoff/SearchGitKiller)** | A site for searching GitHub projects by a rough description, without knowing the exact repository name. | 🟢 Completed (Beta Version) |
-| **[SearchGitKillerApp](https://github.com/gdacoff/SearchGitKillerApp)** | A desktop search app for finding GitHub projects based on a rough description. | 🟢 Completed (Beta Version) |
-| **[KillerMaxCLI](https://github.com/gdacoff/KillerMaxCLI)** | A unified tool for running, managing, and interacting with multiple independent CLIs. | ⚪ Concept |
-| **[Commercial mod (Minecraft) - LucasMod](https://github.com/gdacoff/LucasMod)** | Private commission built around urban development, city systems, and custom gameplay loops. | 🟡 In development |
-| **[Horror Mod (Minecraft) - x1.5.9_delta](https://github.com/gdacoff/x1.5.9_delta)** | Atmospheric retro horror mod with a frightening environment and a constant sense of vulnerability. | 🟡 In development |
-| **[Horror Mod (Minecraft) - alpha_deprecated](https://github.com/gdacoff/Alpha_Deprecated)** | Conceptual retro horror mod based on leaked 2009 alpha core mechanics. | 🟡 In development |
+| <a href="https://github.com/gdacoff/KilllTheFrizz"><img src="https://img.shields.io/badge/Tech_Mod-KilllTheFrizz-0f071a?style=for-the-badge&labelColor=7c3aed" alt="Tech mod - KilllTheFrizz" /></a> | Server-side performance optimization mod for Minecraft 1.21.1, focused on intelligent entity sleeping, villager AI throttling, and collision optimization. | 🟢 Completed (Beta Version) |
+| <a href="https://github.com/gdacoff/SearchGitKiller"><img src="https://img.shields.io/badge/Web_Tool-SearchGitKiller-0f071a?style=for-the-badge&labelColor=7c3aed" alt="Web tool - SearchGitKiller" /></a> | A site for searching GitHub projects by a rough description, without knowing the exact repository name. | 🟢 Completed (Beta Version) |
+| <a href="https://github.com/gdacoff/SearchGitKillerApp"><img src="https://img.shields.io/badge/Desktop-SearchGitKillerApp-0f071a?style=for-the-badge&labelColor=7c3aed" alt="Desktop tool - SearchGitKillerApp" /></a> | A desktop search app for finding GitHub projects based on a rough description. | 🟢 Completed (Beta Version) |
+| <a href="https://github.com/gdacoff/KillerMaxCLI"><img src="https://img.shields.io/badge/CLI_Tool-KillerMaxCLI-0f071a?style=for-the-badge&labelColor=7c3aed" alt="CLI tool - KillerMaxCLI" /></a> | A unified tool for running, managing, and interacting with multiple independent CLIs. | ⚪ Concept |
+| <a href="https://github.com/gdacoff/LucasMod"><img src="https://img.shields.io/badge/Commercial-LucasMod-0f071a?style=for-the-badge&labelColor=ff1f3d" alt="Commercial mod - LucasMod" /></a> | Private commission built around urban development, city systems, and custom gameplay loops. | 🟡 In development |
+| <a href="https://github.com/gdacoff/x1.5.9_delta"><img src="https://img.shields.io/badge/Horror_Mod-x1.5.9__delta-0f071a?style=for-the-badge&labelColor=ff1f3d" alt="Horror mod - x1.5.9_delta" /></a> | Atmospheric retro horror mod with a frightening environment and a constant sense of vulnerability. | 🟡 In development |
+| <a href="https://github.com/gdacoff/Alpha_Deprecated"><img src="https://img.shields.io/badge/Horror_Mod-alpha__deprecated-0f071a?style=for-the-badge&labelColor=ff1f3d" alt="Horror mod - alpha_deprecated" /></a> | Conceptual retro horror mod based on leaked 2009 alpha core mechanics. | 🟡 In development |
 
 <div align="center">
   <br />
