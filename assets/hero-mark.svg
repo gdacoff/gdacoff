@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="900" height="132" role="img" aria-label="KILLERZERO - All hail Lelouch. Java developer and mod creator.">
+  <defs>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="42%" stop-color="#f3effa" />
+      <stop offset="100%" stop-color="#c4b5fd" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff1f3d" stop-opacity="0" />
+      <stop offset="28%" stop-color="#ff1f3d" />
+      <stop offset="52%" stop-color="#d61f69" />
+      <stop offset="76%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="redAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff1f3d" stop-opacity="0.32" />
+      <stop offset="55%" stop-color="#7c3aed" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#07030d" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .dot { animation: pulse 2.6s ease-in-out infinite; transform-origin: 282px 26px; }
+      .shimmer { animation: sweep 5.5s ease-in-out infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.82); }
+      }
+      @keyframes sweep {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <ellipse cx="450" cy="76" rx="340" ry="52" fill="url(#redAura)" />
+
+  <!-- Static finished motto with pulsing red Geass dot -->
+  <circle class="dot" cx="282" cy="26" r="4.5" fill="#ff1f3d" />
+  <text x="296" y="31" fill="#f3effa" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.2">
+    All hail Lelouch. Java developer &amp; mod creator.
+  </text>
+
+  <!-- Monumental tight-tracked KILLERZERO wordmark -->
+  <text x="450" y="106" text-anchor="middle" fill="url(#titleGrad)" font-family="'Arial Black', Impact, 'Segoe UI Black', system-ui, sans-serif" font-size="76" font-weight="900" letter-spacing="-2.5">
+    KILLERZERO
+  </text>
+
+  <!-- Glowing tri-tone underline -->
+  <rect class="shimmer" x="120" y="122" width="660" height="2" rx="1" fill="url(#accentLine)" />
+</svg>
