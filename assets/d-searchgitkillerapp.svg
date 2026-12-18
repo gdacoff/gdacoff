@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 58" width="470" height="58" role="img" aria-label="A desktop search app for finding GitHub projects based on a rough description.">
+  <defs>
+    <linearGradient id="bg_dsearchgitkillerappsvg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140a26" />
+      <stop offset="100%" stop-color="#0b0514" />
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="468.5" height="56.5" rx="10" fill="url(#bg_dsearchgitkillerappsvg)" stroke="#7c3aed" stroke-opacity="0.34" stroke-width="1.15" />
+  <text x="14" y="22.5" fill="#d3cae4" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500">Desktop app to find <tspan fill="#ffffff" font-weight="700">GitHub projects</tspan> without exact names</text>
+  <rect x="14" y="31" width="64" height="20" rx="6" fill="#7c3aed" fill-opacity="0.18" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="0.9" />
+  <text x="46" y="44.5" text-anchor="middle" fill="#ddd6fe" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Desktop</text>
+  <rect x="86" y="31" width="44" height="20" rx="6" fill="#7c3aed" fill-opacity="0.18" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="0.9" />
+  <text x="108" y="44.5" text-anchor="middle" fill="#ddd6fe" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Rust</text>
+  <rect x="138" y="31" width="90" height="20" rx="6" fill="#7c3aed" fill-opacity="0.18" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="0.9" />
+  <text x="183" y="44.5" text-anchor="middle" fill="#ddd6fe" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Fast Lookup</text>
+</svg>

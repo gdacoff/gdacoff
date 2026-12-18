@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 58" width="470" height="58" role="img" aria-label="Conceptual retro horror mod based on leaked 2009 alpha core mechanics.">
+  <defs>
+    <linearGradient id="bg_dalphadeprecatedsvg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b0813" />
+      <stop offset="100%" stop-color="#0b0514" />
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="468.5" height="56.5" rx="10" fill="url(#bg_dalphadeprecatedsvg)" stroke="#ff1f3d" stroke-opacity="0.34" stroke-width="1.15" />
+  <text x="14" y="22.5" fill="#d3cae4" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500">Conceptual horror based on <tspan fill="#ffffff" font-weight="700">leaked 2009 alpha core</tspan></text>
+  <rect x="14" y="31" width="109" height="20" rx="6" fill="#ff1f3d" fill-opacity="0.18" stroke="#ff5c77" stroke-opacity="0.45" stroke-width="0.9" />
+  <text x="68.5" y="44.5" text-anchor="middle" fill="#ffd4dc" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">2009 Mechanics</text>
+  <rect x="131" y="31" width="57" height="20" rx="6" fill="#ff1f3d" fill-opacity="0.18" stroke="#ff5c77" stroke-opacity="0.45" stroke-width="0.9" />
+  <text x="159.5" y="44.5" text-anchor="middle" fill="#ffd4dc" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Horror</text>
+  <rect x="196" y="31" width="77" height="20" rx="6" fill="#ff1f3d" fill-opacity="0.18" stroke="#ff5c77" stroke-opacity="0.45" stroke-width="0.9" />
+  <text x="234.5" y="44.5" text-anchor="middle" fill="#ffd4dc" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Minecraft</text>
+</svg>
